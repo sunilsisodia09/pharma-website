@@ -1,0 +1,91 @@
+/* ---------- Layout ---------- */
+.chapters-layout {
+  display: flex;
+  min-height: 100vh; /* full screen if needed */
+  background: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  align-items: flex-start;
+}
+
+/* ---------- Sidebar ---------- */
+.topics-sidebar {
+  position: sticky;       /* not fixed anymore, adjusts with content */
+  top: 0;
+  width: 260px;
+  min-height: 100%;       /* match content height */
+  background: #ffffff;
+  border-right: 2px solid #e0e0e0;
+  padding: 20px;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.05);
+}
+
+.topics-sidebar h2 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-bottom: 2px solid #4cafef;
+  padding-bottom: 8px;
+}
+
+.topics-sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.chapter-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: #f0f4f8;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #34495e;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.chapter-btn:hover {
+  background: #e3f2fd;
+  color: #0077cc;
+}
+
+.chapter-btn.active {
+  background: #4cafef;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* ---------- Main Content ---------- */
+.chapter-content {
+  flex: 1;                /* take remaining space */
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-left: 20px;      /* space between sidebar and content */
+}
+
+.chapter-content h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-left: 6px solid #4cafef;
+  padding-left: 10px;
+}
+
+.chapter-content h3 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  color: #0077cc;
+}
+
+.chapter-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 10px;
+}

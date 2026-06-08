@@ -1,0 +1,126 @@
+.subjects-container {
+  padding: 40px 20px 0;
+
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+
+/* Main heading */
+.subjects-container h1 {
+  color: #00794d;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 30px; /* reduced from 40px */
+  position: relative;
+}
+
+.subjects-container h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: #00b386;
+  margin: 10px auto 0;
+  border-radius: 4px;
+}
+
+/* Two-column layout */
+.subjects-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 320px;
+}
+
+.column h2 {
+  color: #00794d;
+  font-size: 24px;
+  margin-bottom: 16px; /* reduced */
+  text-align: center;
+  border-bottom: 2px solid #00c28b;
+  padding-bottom: 6px;
+}
+
+/* Year toggle button */
+.year-group {
+  margin-bottom: 20px; /* reduced from 25px */
+  text-align: center;
+}
+
+.year-button {
+  background-color: #00a67d;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 10px auto;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  min-width: 240px;
+}
+
+.year-button:hover {
+  background-color: #00794d;
+  transform: scale(1.03);
+}
+
+/* Subject list */
+.subjects-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 12px; /* reduced from 15px */
+  padding: 0;
+  list-style: none;
+}
+
+/* Individual subject buttons */
+.subjects-list li {
+  margin: 0;
+}
+
+.subjects-list button {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  min-width: 200px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.subjects-list button:hover {
+  background-color: #e6f7f2;
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .subjects-columns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .column {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  .year-button,
+  .subjects-list button {
+    width: 100%;
+    max-width: 300px;
+  }
+}
